@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конференции. РФ</title>
+    <link rel="stylesheet" href="plaksina.css">
+    <script src="plaksina.js" defer></script>
+</head>
+<body>
+
+    <!-- ШАПКА САЙТА -->
+    <header class="header"> 
+        <div class="header__container">
+            <nav class="header__nav">
+                <a href="plaksina.html" class="header__logo">Конференции.РФ</a>
+                <ul class="header__list">
+                    <li><a href="plaksina4.html" class="header__list-link">Бронирование</a></li>
+                    <li><a href="plaksina3.html" class="header__list-link">Вход</a></li>
+                </ul>
+                <a href="plaksina2.html" class="header__button">Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- СЕКЦИЯ КАРУСЕЛИ -->
+        <section class="carousel-section" id="carousel">
+            <div class="carousel__container">
+                <div class="carousel__header">
+                    <h2 class="carousel__title">Выбор помещения</h2>
+                    <p class="carousel__desc">Информационная система для выбора и бронирования пространств</p>
+                </div>
+
+                <div class="carousel-container">
+                    <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Назад">❮</button>
+
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track" id="carouselTrack">
+                            
+                            <!-- Слайд 1 -->
+                            <div class="carousel-slide">
+                                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1000&auto=format&fit=crop" alt="Аудитория">
+                                <div class="carousel-caption">
+                                    <h3>Аудитория</h3>
+                                    <p>Идеально для лекций, семинаров и мастер-классов</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Слайд 2 -->
+                            <div class="carousel-slide">
+                                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1000&auto=format&fit=crop" alt="Коворкинг">
+                                <div class="carousel-caption">
+                                    <h3>Коворкинг</h3>
+                                    <p>Современное пространство для командной работы</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Слайд 3 -->
+                            <div class="carousel-slide">
+                                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=1000&auto=format&fit=crop" alt="Кинозал">
+                                <div class="carousel-caption">
+                                    <h3>Кинозал</h3>
+                                    <p>Для масштабных презентаций и кинопоказов</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Слайд 4 -->
+                            <div class="carousel-slide">
+                                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1000&auto=format&fit=crop" alt="Конференц-зал">
+                                <div class="carousel-caption">
+                                    <h3>Конференц-зал</h3>
+                                    <p>Премиальное оснащение для ключевых встреч</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <button class="carousel-btn next-btn" id="nextBtn" aria-label="Вперед">❯</button>
+                </div>
+
+                <div class="carousel-dots" id="carouselDots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ (FOOTER) -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="plaksina.html" class="footer__logo">Конференции.РФ</a>
+                    <p class="footer__desc">
+                        Информационная система для бронирования помещений для проведения Всероссийских конференций.
+                    </p>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__list">
+                        <li><a href="plaksina.html" class="footer__link">Главная</a></li>
+                        <li><a href="plaksina4.html" class="footer__link">Бронирование</a></li>
+                        <li><a href="plaksina3.html" class="footer__link">Вход</a></li>
+                    </ul>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Помещения</h4>
+                    <ul class="footer__list">
+                        <li><span class="footer__link" style="color: var(--gray);">Аудитория</span></li>
+                        <li><span class="footer__link" style="color: var(--gray);">Коворкинг</span></li>
+                        <li><span class="footer__link" style="color: var(--gray);">Кинозал</span></li>
+                        <li><span class="footer__link" style="color: var(--gray);">Конференц-зал</span></li>
+                    </ul>
+                </div>
+                <div class="footer__contacts">
+                    <h4 class="footer__title">Контакты</h4>
+                    <p class="footer__contact-item">Москва, ул. Конференций, д. 10</p>
+                    <p class="footer__contact-item">8 (800) 555-35-35</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">2026 Портал «Конференции. РФ». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

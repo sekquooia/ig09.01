@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация — Конференции. РФ</title>
+    <link rel="stylesheet" href="plaksina.css">
+</head>
+<body>
+
+    <!-- ШАПКА САЙТА -->
+    <header class="header"> 
+        <div class="header__container">
+            <nav class="header__nav">
+                <a href="plaksina.html" class="header__logo">Конференции.РФ</a>
+                <ul class="header__list">
+                    <li><a href="plaksina4.html" class="header__list-link">Бронирование</a></li>
+                    <li><a href="plaksina3.html" class="header__list-link">Вход</a></li>
+                </ul>
+                <a href="plaksina2.html" class="header__button">Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ (СТРАНИЦА АВТОРИЗАЦИИ) -->
+    <main>
+        <section class="auth-section">
+            <div class="auth__container">
+                <div class="auth__card">
+                    <h2 class="auth__title">Авторизация</h2>
+                    <p class="auth__desc">Войдите в систему для бронирования помещений</p>
+                    
+                    <form id="authForm" onsubmit="handleAuth(event)" class="auth__form">
+                        <div class="auth__field">
+                            <label class="auth__label">Логин:</label>
+                            <input type="text" id="authLogin" class="auth__input" placeholder="Введите ваш логин" required>
+                        </div>
+
+                        <div class="auth__field">
+                            <label class="auth__label">Пароль:</label>
+                            <input type="password" id="authPassword" class="auth__input" placeholder="••••••••" required>
+                        </div>
+
+                        <!-- Сообщение об ошибке некорректного ввода -->
+                        <span class="auth__error-global" id="authError">Неверный логин или пароль. Попробуйте еще раз.</span>
+
+                        <button type="submit" class="auth__submit-btn">Войти в систему</button>
+                    </form>
+
+                    <div class="auth__switch">
+                        Еще не зарегистрированы? <a href="register.html" class="auth__switch-link">Регистрация</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="plaksina5.html" class="footer__logo">Конференции.РФ</a>
+                    <p class="footer__desc">
+                        Информационная система для бронирования помещений для проведения Всероссийских конференций.
+                    </p>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__list">
+                        <li><a href="plaksina5.html" class="footer__link">Главная</a></li>
+                        <li><a href="plaksina5.html" class="footer__link">Бронирование</a></li>
+                        <li><a href="plaksina5.html" class="footer__link">Вход</a></li>
+                    </ul>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Помещения</h4>
+                    <ul class="footer__list">
+                        <li><span class="footer__link" style="color: var(--gray);">Аудитория</span></li>
+                        <li><span class="footer__link" style="color: var(--gray);">Коворкинг</span></li>
+                        <li><span class="footer__link" style="color: var(--gray);">Кинозал</span></li>
+                        <li><span class="footer__link" style="color: var(--gray);">Конференц-зал</span></li>
+                    </ul>
+                </div>
+                <div class="footer__contacts">
+                    <h4 class="footer__title">Контакты</h4>
+                    <p class="footer__contact-item"> Москва, ул. Конференций, д. 10</p>
+                    <p class="footer__contact-item"> 8 (800) 555-35-35</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright"> 2026 Портал «Конференции. РФ». Все права защищены.</p>
+            </div>
+        </div>
+    </footer> 
+</body>
+</html>
